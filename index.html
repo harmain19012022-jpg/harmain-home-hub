@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmain Home Hub</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0f5132;
+            --secondary-color: #d1e7dd;
+            --accent-color: #dc3545;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+        }
+        .navbar {
+            background-color: var(--primary-color) !important;
+        }
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+        .hero-banner {
+            background: linear-gradient(135deg, #198754, #0f5132);
+            color: white;
+            padding: 30px 15px;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .offer-badge {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .category-card {
+            border: none;
+            border-radius: 15px;
+            transition: transform 0.3s;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .category-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+            background: white;
+        }
+        .product-price {
+            font-size: 1.25rem;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+        .product-old-price {
+            text-decoration: line-through;
+            color: #6c757d;
+            font-size: 0.9rem;
+            margin-left: 8px;
+        }
+        .cart-btn {
+            background-color: var(--primary-color);
+            color: white;
+            width: 100%;
+            border-radius: 8px;
+            border: none;
+            padding: 8px;
+            transition: 0.2s;
+        }
+        .cart-btn:hover {
+            background-color: #0b3d26;
+            color: white;
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+        .whatsapp-float:hover {
+            color: white;
+            background-color: #128c7e;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand font-weight-bold" href="#"><i class="fa-solid fa-house-laptop me-2"></i>Harmain Home Hub</a>
+            <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#offers"><i class="fa-solid fa-percent me-1"></i> Offers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ladies"><i class="fa-solid fa-person-dress me-1"></i> Ladies Wear</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gents"><i class="fa-solid fa-user-tie me-1"></i> Gents Wear</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kitchen"><i class="fa-solid fa-kitchen-set me-1"></i> Kitchenware</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact"><i class="fa-solid fa-location-dot me-1"></i> Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Bumper Offer Section -->
+    <div class="hero-banner" id="offers">
+        <div class="container">
+            <span class="offer-badge mb-2"><i class="fa-solid fa-fire me-1"></i> BUMPER OFFER!</span>
+            <h1 class="display-6 fw-bold mt-2">Harmain Megastore Deals</h1>
+            <p class="lead">Ghar ki zaroorat aur behtareen kapde, sabse saste aur affordable daam me!</p>
+            
+            <!-- Quick Promo Row -->
+            <div class="row g-2 justify-content-center mt-3 text-dark">
+                <div class="col-6 col-md-3">
+                    <div class="bg-light p-2 rounded shadow-sm fw-bold">₹1000 me 5 T-Shirts</div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="bg-light p-2 rounded shadow-sm fw-bold">₹1000 me 4 Shirts</div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="bg-light p-2 rounded shadow-sm fw-bold">₹1000 me 3 Jeans</div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="bg-light p-2 rounded shadow-sm fw-bold">Best Kitchen Combo</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Storefront -->
+    <div class="container">
+
+        <!-- Ladies Wear Section -->
+        <h3 class="fw-bold mb-3 text-dark" id="ladies"><i class="fa-solid fa-person-dress text-success me-2"></i> Ladies Collection</h3>
+        <div class="row">
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="product-card">
+                    <div class="p-3 text-center bg-secondary-subtle" style="height: 150px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-shirt fa-3x text-secondary"></i>
+                    </div>
+                    <div class="p-3">
+                        <h6 class="fw-bold mb-1">Premium Kurti Pant Set</h6>
+                        <p class="text-muted small mb-2">Combo Pack Available</p>
+                        <div class="mb-3">
+                            <span class="product-price">₹1000</span><span class="small text-muted"> / 3 Pcs</span>
+                        </div>
+                        <button class="cart-btn" onclick="orderProduct('Premium Kurti Pant Set (Combo)')"><i class="fa-solid fa-bag-shopping me-1"></i> Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="product-card">
+                    <div class="p-3 text-center bg-secondary-subtle" style="height: 150px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-person-dress fa-3x text-secondary"></i>
+                    </div>
+                    <div class="p-3">
+                        <h6 class="fw-bold mb-1">Designer Ladies Top</h6>
+                        <p class="text-muted small mb-2">High Quality Fabric</p>
+                        <div class="mb-3">
+                            <span class="product-price">₹299</span><span class="product-old-price">₹499</span>
+                        </div>
+                        <button class="cart-btn" onclick="orderProduct('Designer Ladies Top')"><i class="fa-solid fa-bag-shopping me-1"></i> Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gents Wear Section -->
+        <h3 class="fw-bold mb-3 mt-4 text-dark" id="gents"><i class="fa-solid fa-user-tie text-success me-2"></i> Gents Collection</h3>
+        <div class="row">
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="product-card">
+                    <div class="p-3 text-center bg-secondary-subtle" style="height: 150px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-shirt fa-3x text-secondary"></i>
+                    </div>
+                    <div class="p-3">
+                        <h6 class="fw-bold mb-1">Casual Cotton Shirts</h6>
+                        <p class="text-muted small mb-2">Bumper Combo Offer</p>
+                        <div class="mb-3">
+                            <span class="product-price">₹1000</span><span class="small text-muted"> / 4 Shirts</span>
+                        </div>
+                        <button class="cart-btn" onclick="orderProduct('Gents Shirts Combo (4 Pcs)')"><i class="fa-solid fa-bag-shopping me-1"></i> Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="product-card">
+                    <div class="p-3 text-center bg-secondary-subtle" style="height: 150px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-shirt fa-3x text-secondary"></i>
+                    </div>
+                    <div class="p-3">
+                        <h6 class="fw-bold mb-1">Stylish Men's Jeans</h6>
+                        <p class="text-muted small mb-2">Super Comfort Fit</p>
+                        <div class="mb-3">
+                            <span class="product-price">₹1000</span><span class="small text-muted"> / 3 Jeans</span>
+                        </div>
+                        <button class="cart-btn" onclick="orderProduct('Gents Jeans Combo (3 Pcs)')"><i class="fa-solid fa-bag-shopping me-1"></i> Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kitchen & Homecare Section -->
+        <h3 class="fw-bold mb-3 mt-4 text-dark" id="kitchen"><i class="fa-solid fa-kitchen-set text-success me-2"></i> Kitchen & Homecare</h3>
+        <div class="row">
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="product-card">
+                    <div class="p-3 text-center bg-secondary-subtle" style="height: 150px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-fire-burner fa-3x text-secondary"></i>
+                    </div>
+                    <div class="p-3">
+                        <h6 class="fw-bold mb-1">Non-Stick Cookware Set</h6>
+                        <p class="text-muted small mb-2">Durable & Scratch Resistant</p>
+                        <div class="mb-3">
+                            <span class="product-price">₹899</span><span class="product-old-price">₹1499</span>
+                        </div>
+                        <button class="cart-btn" onclick="orderProduct('Non-Stick Cookware Set')"><i class="fa-solid fa-bag-shopping me-1"></i> Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="product-card">
+                    <div class="p-3 text-center bg-secondary-subtle" style="height: 150px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-box-open fa-3x text-secondary"></i>
+                    </div>
+                    <div class="p-3">
+                        <h6 class="fw-bold mb-1">Premium Storage Containers</h6>
+                        <p class="text-muted small mb-2">Air-tight 6 Piece Set</p>
+                        <div class="mb-3">
+                            <span class="product-price">₹349</span><span class="product-old-price">₹599</span>
+                        </div>
+                        <button class="cart-btn" onclick="orderProduct('6-Piece Container Set')"><i class="fa-solid fa-bag-shopping me-1"></i> Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Shop Location & Footer -->
+        <div class="bg-white rounded p-4 shadow-sm mt-5 mb-5" id="contact">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="fw-bold text-success mb-3"><i class="fa-solid fa-shop me-2"></i>HARMAIN KITCHEN AND HOMECARES</h5>
+                    <p class="mb-1 text-muted"><i class="fa-solid fa-location-dot me-2"></i>Near Noor Hospital, Papa Ka Naka,</p>
+                    <p class="mb-3 text-muted">Rashid Compound, Kausa Mumbra.</p>
+                    <p class="mb-1 text-muted"><i class="fa-solid fa-phone me-2"></i>+91 9326323520 / 9324870332</p>
+                </div>
+                <div class="col-md-6 text-md-end mt-3 mt-md-0 d-flex flex-column justify-content-center">
+                    <p class="fw-bold mb-1 text-success">Shop Timing</p>
+                    <p class="text-muted small">11:00 AM to 10:00 PM (Open All Days)</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/9326323520?text=Hi%20Harmain%20Home%20Hub,%20I%20want%20to%20enquire%20about%20products." class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        function orderProduct(productName) {
+            var phoneNumber = "9326323520"; 
+            var message = "Hello Harmain Home Hub, mujhse ye item order/enquire karna hai: " + productName;
+            var whatsappUrl = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(message);
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
